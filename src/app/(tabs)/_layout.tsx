@@ -1,3 +1,4 @@
+
 import { Tabs } from 'expo-router';
 
 export default function OngletsLayout() {
@@ -9,9 +10,20 @@ export default function OngletsLayout() {
         headerTintColor: '#ffffff',
       }}
     >
-      <Tabs.Screen name="index" options={{ title: 'Accueil' }} />
-      <Tabs.Screen name="services" options={{ title: 'Services' }} />
-      <Tabs.Screen name="infos" options={{ title: 'Infos' }} />
+      <Tabs.Screen
+        name="index"
+        options={{ title: 'Accueil' }}
+      />
+
+      <Tabs.Screen
+        name="activites"
+        options={{ title: 'Activités' }}
+      />
+
+      <Tabs.Screen
+        name="infos"
+        options={{ title: 'Infos' }}
+      />
     </Tabs>
   );
 }
